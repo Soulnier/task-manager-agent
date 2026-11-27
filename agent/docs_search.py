@@ -37,3 +37,6 @@ def search(workspace, query, limit=3):
                          [part for _, _, part in matched[:3]]))
     hits.sort()
     return "\n\n".join(path + ":\n" + "\n".join(parts) for _, path, parts in hits[:limit]) or "Совпадений нет."
+
+
+keyword_search_docs = search

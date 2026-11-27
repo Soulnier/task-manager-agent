@@ -233,3 +233,7 @@ agent/workspace/docs/*
 *.pyc
 agent/sessions/*
 !agent/sessions/.gitkeep
+
+.idea/
+agent/index/
+!agent/workspace/docs/*.md
