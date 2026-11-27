@@ -1,0 +1,35 @@
+test_active_turn_too_big (test_context.Budget.test_active_turn_too_big) ... ok
+test_whole_turn_only (test_context.Budget.test_whole_turn_only) ... ok
+test_tool_schema_and_arguments_count (test_context.Estimate.test_tool_schema_and_arguments_count) ... ok
+test_summary_and_fallback (test_context.Memory.test_summary_and_fallback) ... ok
+test_hits_limit_and_boundary (test_docs.Docs.test_hits_limit_and_boundary) ... ok
+test_report_pipeline_without_network (test_eval_search.TestEvaluation.test_report_pipeline_without_network) ... ok
+test_cache_invalidation_and_corruption (test_rag.TestRAG.test_cache_invalidation_and_corruption) ... ok
+test_chunk_overlap_and_metadata (test_rag.TestRAG.test_chunk_overlap_and_metadata) ... ok
+test_cosine_and_metrics (test_rag.TestRAG.test_cosine_and_metrics) ... ok
+test_search_empty_threshold_and_validation (test_rag.TestRAG.test_search_empty_threshold_and_validation) ... ok
+test_symlink_not_indexed (test_rag.TestRAG.test_symlink_not_indexed) ... ok
+test_invalid_id (test_sessions.SessionTest.test_invalid_id) ... ok
+test_reload_no_duplicate_prompt_and_no_key (test_sessions.SessionTest.test_reload_no_duplicate_prompt_and_no_key) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.173s
+
+OK
+TRIM: removed=5 before=213 after=32
+SUMMARY: removed=2 before=568 after=38
+SUMMARY: Нет ответа; переход к trim.
+TRIM: removed=2 before=568 after=23
+INDEX: rebuilt, 9 chunks, 0.000s
+INDEX: cache hit, 9 chunks, 0.000s
+INDEX: rebuilt, 1 chunks, 0.000s
+INDEX: rebuilt, 1 chunks, 0.000s
+INDEX: rebuilt, 1 chunks, 0.000s
+INDEX: rebuilt, 0 chunks, 0.000s
+INDEX: rebuilt, 1 chunks, 0.000s
+INDEX: rebuilt, 9 chunks, 0.000s
+INDEX: cache hit, 9 chunks, 0.000s
+INDEX: cache hit, 9 chunks, 0.000s
+INDEX: rebuilt, 0 chunks, 0.000s
+INDEX: cache hit, 0 chunks, 0.000s
+INDEX: rebuilt, 9 chunks, 0.000s

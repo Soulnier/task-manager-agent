@@ -57,7 +57,7 @@ class RAG:
         self.index_dir = Path(index_dir or ROOT / 'index')
         self.size = int(size if size is not None else os.getenv('CHUNK_SIZE', '800'))
         self.overlap = int(overlap if overlap is not None else os.getenv('CHUNK_OVERLAP', '150'))
-        self.min_score = float(min_score if min_score is not None else os.getenv('MIN_SCORE', '0.5'))
+        self.min_score = float(min_score if min_score is not None else os.getenv('MIN_SCORE', '0.46'))
         if self.size <= 0 or not 0 <= self.overlap < self.size or not -1 <= self.min_score <= 1:
             raise ValueError('Некорректные настройки RAG.')
         self.model = model or os.getenv('EMBED_MODEL', 'bge-m3')
@@ -127,6 +127,8 @@ class RAG:
         for offset in range(0, len(chunks), 32):
             vectors.extend(self.embed([self.doc_prefix + c['title'] + '\n' + c['text']
                                        for c in chunks[offset:offset+32]]))
+        if vectors:
+            self.validate_vectors(vectors, len(chunks))
         result = {'hash': digest, 'model': self.model, 'size': self.size,
                   'overlap': self.overlap, 'chunks': chunks, 'vectors': vectors}
         self.index_dir.mkdir(parents=True, exist_ok=True)
