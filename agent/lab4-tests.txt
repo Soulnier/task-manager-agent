@@ -13,7 +13,7 @@ test_invalid_id (test_sessions.SessionTest.test_invalid_id) ... ok
 test_reload_no_duplicate_prompt_and_no_key (test_sessions.SessionTest.test_reload_no_duplicate_prompt_and_no_key) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.173s
+Ran 13 tests in 0.161s
 
 OK
 TRIM: removed=5 before=213 after=32
@@ -22,12 +22,12 @@ SUMMARY: Нет ответа; переход к trim.
 TRIM: removed=2 before=568 after=23
 INDEX: rebuilt, 9 chunks, 0.000s
 INDEX: cache hit, 9 chunks, 0.000s
-INDEX: rebuilt, 1 chunks, 0.000s
+INDEX: rebuilt, 1 chunks, 0.001s
 INDEX: rebuilt, 1 chunks, 0.000s
 INDEX: rebuilt, 1 chunks, 0.000s
 INDEX: rebuilt, 0 chunks, 0.000s
 INDEX: rebuilt, 1 chunks, 0.000s
-INDEX: rebuilt, 9 chunks, 0.000s
+INDEX: rebuilt, 9 chunks, 0.001s
 INDEX: cache hit, 9 chunks, 0.000s
 INDEX: cache hit, 9 chunks, 0.000s
 INDEX: rebuilt, 0 chunks, 0.000s

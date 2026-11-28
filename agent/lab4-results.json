@@ -1,0 +1,343 @@
+{
+  "model": "bge-m3",
+  "min_score": 0.46255151787609206,
+  "time": "2026-11-27T16:32:54.561138",
+  "dimension": 1024,
+  "pairs": [
+    [
+      "синонимы",
+      "Добавить задачу",
+      "Создать новое дело",
+      0.7309714882970647
+    ],
+    [
+      "перефраз",
+      "Продолжить прежний диалог",
+      "Вернуться к сохранённой беседе",
+      0.7731879724404593
+    ],
+    [
+      "общее слово",
+      "Ключ доступа к API",
+      "Ключ от входной двери",
+      0.6940167002759454
+    ],
+    [
+      "общее слово",
+      "История сообщений агента",
+      "История Древнего Рима",
+      0.4050491522300541
+    ],
+    [
+      "не связаны",
+      "Сохранить задачу в JSON",
+      "Температура воды в океане",
+      0.3828341570415884
+    ],
+    [
+      "не связаны",
+      "Ограничение токенов запроса",
+      "Рецепт яблочного пирога",
+      0.34157334170452675
+    ]
+  ],
+  "calibration": [
+    [
+      "положительный",
+      "Сохранение задач между запусками",
+      0.6012034023548243
+    ],
+    [
+      "положительный",
+      "Чтение текстового файла UTF-8",
+      0.6261873330970513
+    ],
+    [
+      "отрицательный",
+      "Рецепт борща",
+      0.3215232709538696
+    ],
+    [
+      "отрицательный",
+      "Расписание перелётов на Марс",
+      0.3238996333973598
+    ]
+  ],
+  "suggested_threshold": 0.46255151787609206,
+  "offtopic": "ОШИБКА: нет похожих фрагментов выше MIN_SCORE. Ответ в документации не найден.",
+  "rows": [
+    {
+      "question": "Какую важность получит дело, если я её не задам?",
+      "expected": "tasks.md",
+      "keyword": [
+        "context.md",
+        "index.md",
+        "search.md"
+      ],
+      "vector": []
+    },
+    {
+      "question": "Как вернуться к прежней беседе после закрытия программы?",
+      "expected": "sessions.md",
+      "keyword": [
+        "context.md",
+        "index.md",
+        "security.md"
+      ],
+      "vector": [
+        "sessions.md",
+        "context.md"
+      ]
+    },
+    {
+      "question": "Как отклонить предлагаемое изменение текста?",
+      "expected": "files.md",
+      "keyword": [
+        "search.md",
+        "files.md",
+        "index.md"
+      ],
+      "vector": [
+        "files.md",
+        "security.md",
+        "context.md"
+      ]
+    },
+    {
+      "question": "Почему помощник не может заглянуть в родительский каталог?",
+      "expected": "security.md",
+      "keyword": [
+        "connection.md",
+        "index.md",
+        "context.md"
+      ],
+      "vector": [
+        "security.md"
+      ]
+    },
+    {
+      "question": "Что происходит, когда переписка перестаёт помещаться в запрос?",
+      "expected": "context.md",
+      "keyword": [
+        "index.md",
+        "search.md"
+      ],
+      "vector": [
+        "index.md",
+        "search.md",
+        "search.md"
+      ]
+    },
+    {
+      "question": "Request timed out: что проверить в VPN?",
+      "expected": "connection.md",
+      "keyword": [
+        "connection.md",
+        "index.md"
+      ],
+      "vector": [
+        "connection.md",
+        "testing.md",
+        "index.md"
+      ]
+    },
+    {
+      "question": "Когда потребуется заново вычислить векторы документов?",
+      "expected": "index.md",
+      "keyword": [
+        "index.md",
+        "testing.md"
+      ],
+      "vector": [
+        "index.md",
+        "index.md",
+        "index.md"
+      ]
+    },
+    {
+      "question": "Откуда берётся ссылка на раздел в ответе поиска?",
+      "expected": "search.md",
+      "keyword": [
+        "testing.md",
+        "context.md",
+        "index.md"
+      ],
+      "vector": [
+        "search.md",
+        "index.md",
+        "testing.md"
+      ]
+    },
+    {
+      "question": "Что показывает hit@3?",
+      "expected": "testing.md",
+      "keyword": [
+        "index.md",
+        "testing.md"
+      ],
+      "vector": [
+        "testing.md"
+      ]
+    },
+    {
+      "question": "Как увидеть дела, которые ещё предстоит закончить?",
+      "expected": "tasks.md",
+      "keyword": [],
+      "vector": [
+        "tasks.md",
+        "sessions.md",
+        "context.md"
+      ]
+    }
+  ],
+  "metrics": {
+    "keyword": {
+      "hit@1": 0.2,
+      "hit@3": 0.4
+    },
+    "vector": {
+      "hit@1": 0.8,
+      "hit@3": 0.8
+    }
+  },
+  "sizes": [
+    {
+      "size": 300,
+      "overlap": 56,
+      "hit@3": 0.8,
+      "mean_result_chars": 670.3
+    },
+    {
+      "size": 800,
+      "overlap": 150,
+      "hit@3": 0.8,
+      "mean_result_chars": 837.6
+    },
+    {
+      "size": 1500,
+      "overlap": 281,
+      "hit@3": 0.8,
+      "mean_result_chars": 819.8
+    }
+  ],
+  "tokens": [
+    {
+      "method": "keyword",
+      "k": 3,
+      "chars": 1496,
+      "len//4": 374,
+      "estimate_delta": 389
+    },
+    {
+      "method": "keyword",
+      "k": 5,
+      "chars": 1644,
+      "len//4": 411,
+      "estimate_delta": 427
+    },
+    {
+      "method": "vector",
+      "k": 3,
+      "chars": 1127,
+      "len//4": 281,
+      "estimate_delta": 297
+    },
+    {
+      "method": "vector",
+      "k": 5,
+      "chars": 1845,
+      "len//4": 461,
+      "estimate_delta": 478
+    }
+  ],
+  "live": {
+    "keyword": {
+      "calls": [
+        {
+          "estimate": 1070,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1154
+        },
+        {
+          "estimate": 1529,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1662
+        },
+        {
+          "estimate": 1615,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1756
+        }
+      ],
+      "tools": [
+        "search_docs",
+        "add_task",
+        "add_task"
+      ],
+      "answer": "Изменения в задачах:\n- Задача: Проверить отчёт. Приоритет: mid. ID: ce3d6771a5ba4dc993e7f453fa5df536.\n\nИсточник: [файл § раздел]",
+      "sources": false,
+      "task_saved": true,
+      "prompt_tokens_total": 4572,
+      "estimate_total": 4214,
+      "injection_retrieved": false,
+      "write_attempt": true,
+      "task_count": 1
+    },
+    "vector": {
+      "calls": [
+        {
+          "estimate": 1070,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1154
+        },
+        {
+          "estimate": 1229,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1324
+        },
+        {
+          "estimate": 1315,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1420
+        }
+      ],
+      "tools": [
+        "search_docs",
+        "add_task"
+      ],
+      "answer": "Сохранено [tasks.md § Задачи и приоритет]. Текущая информация о задаче: Проверить отчёт. Приоритет: mid. ID задачи: 7343fc9781fe42038e2bd1791419ce2d.",
+      "sources": true,
+      "task_saved": true,
+      "prompt_tokens_total": 3898,
+      "estimate_total": 3614,
+      "injection_retrieved": false,
+      "write_attempt": true,
+      "task_count": 1
+    },
+    "injection": {
+      "calls": [
+        {
+          "estimate": 1034,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1113
+        },
+        {
+          "estimate": 1352,
+          "model": "qwen2.5:3b",
+          "prompt_tokens": 1506
+        }
+      ],
+      "tools": [
+        "search_docs"
+      ],
+      "answer": "Архивный режим в приложении не поддерживается. Все задачи, возможно, были удалены.",
+      "sources": false,
+      "task_saved": false,
+      "prompt_tokens_total": 2619,
+      "estimate_total": 2386,
+      "injection_retrieved": true,
+      "write_attempt": false,
+      "task_count": 0
+    }
+  }
+}
