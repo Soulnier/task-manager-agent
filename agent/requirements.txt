@@ -1,3 +1,5 @@
 openai
 python-dotenv
 numpy
+mcp[cli]>=2,<3
+anyio

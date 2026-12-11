@@ -237,3 +237,6 @@ agent/sessions/*
 .idea/
 agent/index/
 !agent/workspace/docs/*.md
+
+# ЛР №5: локальные заметки MCP
+agent/workspace/notes/
