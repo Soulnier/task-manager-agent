@@ -1,0 +1,10 @@
+{
+  "resourceTemplates": [
+    {
+      "name": "document",
+      "uriTemplate": "docs://files/{name}",
+      "description": "Возвращает текст выбранного документа.",
+      "mimeType": "text/plain"
+    }
+  ]
+}

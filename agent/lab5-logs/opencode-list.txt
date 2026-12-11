@@ -1,0 +1,6 @@
+┌  MCP Servers
+│
+●  ✓ docs connected
+│      <python> <repository>/agent/docs_server.py
+│
+└  1 server(s)

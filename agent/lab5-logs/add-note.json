@@ -1,0 +1,12 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Заметка сохранена: notes/lab5-demo.md"
+    }
+  ],
+  "structuredContent": {
+    "result": "Заметка сохранена: notes/lab5-demo.md"
+  },
+  "isError": false
+}

@@ -1,0 +1,21 @@
+{
+  "model": "local scripted fixture (not an LLM)",
+  "events": [
+    {
+      "type": "tool_use",
+      "tool": "docs_search_docs",
+      "state": {
+        "status": "completed",
+        "input": {
+          "query": "приоритет",
+          "limit": 1
+        },
+        "output": "docs/tasks.md:\n# Задачи и приоритет\nПриоритет по умолчанию — mid (средний). Для срочной задачи укажите high, для менее важной — low. Новая задача получает статус todo."
+      }
+    },
+    {
+      "type": "text",
+      "text": "Средний приоритет: mid [tasks.md]."
+    }
+  ]
+}

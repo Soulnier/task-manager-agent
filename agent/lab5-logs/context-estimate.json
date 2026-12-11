@@ -1,0 +1,10 @@
+{
+  "question": "Прочитай документ о задачах (tasks.md, в ЛР №4 — docs/tasks.md) и назови приоритет по умолчанию. Используй чтение файла без поиска.",
+  "method": "estimate() для первого запроса, без LLM; не prompt_tokens",
+  "lab4_estimate": 1045,
+  "lab4_tools": 6,
+  "lab5_estimate": 437,
+  "lab5_tools": 3,
+  "lab5_estimate_using_lab4_system_prompt": 659,
+  "live_prompt_tokens": null
+}

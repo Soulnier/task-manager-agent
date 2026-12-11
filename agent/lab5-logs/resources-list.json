@@ -1,0 +1,10 @@
+{
+  "resources": [
+    {
+      "name": "docs_index",
+      "uri": "docs://index",
+      "description": "Список документов и первый заголовок каждого.",
+      "mimeType": "text/plain"
+    }
+  ]
+}
