@@ -139,5 +139,3 @@ npx --yes @modelcontextprotocol/inspector@2.19.0 --cli http://127.0.0.1:8000/mcp
 | MCP-схемы при неизменном системном промпте ЛР №4 | 3 | 659 |
 
 Полный вопрос и числа: [context-estimate.json](lab5-logs/context-estimate.json). Изменение вызвано числом и описаниями инструментов и длиной системного промпта, а не протоколом. Это оценки, не реальные prompt_tokens. Для фактического сравнения используйте один модельный идентификатор в обеих версиях, две чистые сессии и одинаковый вопрос из файла измерений. В старом агенте попросите прочитать docs/tasks.md без поиска: этот сценарий не требует эмбеддингов. Сравните prompt_tokens первого вызова в логах обеих версий и укажите, какие схемы были ему переданы. Такой парный прогон с внешней моделью здесь не выполнен.
-
-Справка: [MCP Python SDK](https://py.sdk.modelcontextprotocol.io/), [транспорты MCP](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports), [настройка MCP в OpenCode](https://opencode.ai/docs/mcp-servers), [разрешения OpenCode](https://opencode.ai/docs/permissions/).
